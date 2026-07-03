@@ -4,7 +4,7 @@ Olá, meu nome é Matheus
 
 Este repositório acompanha toda a minha evolução
 
-Meu objetivo é conquistar minha primeira vaga e um futuro bacana
+Meu objetivo é conquistar minha primeira vaga como desenvolvedor e evoluir todos os dias, construindo uma carreira sólida na área de tecnologia.
 
 ## Tecnologias
 
